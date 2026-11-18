@@ -11,3 +11,5 @@ __pycache__/
 .Python
 .uv/
 uv.lock
+# Local Netlify folder
+.netlify
